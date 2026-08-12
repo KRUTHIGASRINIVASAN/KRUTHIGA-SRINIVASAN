@@ -61,6 +61,14 @@ I enjoy solving problems through programming, learning new technologies, and dev
 
 ## 🚀 Featured Projects
 
+### 🏦 Banking Management System
+
+A web-based banking application for managing accounts, transactions, fund transfers, and customer profiles.
+
+**Tech Stack:** Java • Spring Boot • Hibernate • MySQL • JSP • Servlet • HTML • CSS • JavaScript • REST API
+
+🔗 **Repository:** Coming soon
+
 ### 🎥 AI Powered Video Analytics System
 
 AI-based video analytics system designed to detect anomalies and potential threats from video data using computer vision and machine learning techniques.
